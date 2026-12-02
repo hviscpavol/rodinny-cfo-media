@@ -1,0 +1,86 @@
+[
+ {
+  "id": "p15-zoznam",
+  "date": "2026-12-08T10:00:00",
+  "theme": "zelena",
+  "slides": [
+   {
+    "cls": "cover",
+    "html": "<div class='kicker'>Vianoce pod kontrolou</div><h1>Vianočný zoznam v 4 stĺpcoch</h1><div class='sub'>Stačí papier a 10 minút →</div>"
+   },
+   {
+    "html": "<div class='num'>1</div><h2>Komu</h2><p>Všetci, ktorým tento rok kupujete. Aj učiteľky a susedia.</p>"
+   },
+   {
+    "html": "<div class='num'>2</div><h2>Čo</h2><p>Konkrétny nápad. „Niečo pekné“ sa nepočíta.</p>"
+   },
+   {
+    "html": "<div class='num'>3</div><h2>Limit</h2><p>Suma, ktorú neprekročíte. Súčet porovnajte s tým, čo máte.</p>"
+   },
+   {
+    "html": "<div class='num'>4</div><h2>Kúpené</h2><p>Odškrtávajte a zapíšte skutočnú cenu. Uvidíte, či sa zmestíte.</p>"
+   },
+   {
+    "cls": "cta",
+    "html": "<div class='kicker'>Uložte si to</div><h2>A darčeky zapíšte do šablóny</h2><div class='pill'>Odkaz v bio ↑</div>"
+   }
+  ],
+  "caption": "Vianočný zoznam, ktorý vás udrží v rozpočte. 🎄\n\n1️⃣ Komu\n2️⃣ Čo (konkrétne)\n3️⃣ Limit\n4️⃣ Kúpené + skutočná cena\n\n🔖 Uložte si to a spravte si ho ešte tento týždeň.\n📥 Šablóna rozpočtu zadarmo v bio.\n\n#vianoce #darceky #rodinnefinancie #rodinnyrozpocet #setrenie #slovensko"
+ },
+ {
+  "id": "p16-odmena",
+  "date": "2026-12-12T10:00:00",
+  "theme": "modrá",
+  "slides": [
+   {
+    "cls": "cover",
+    "html": "<div class='kicker'>Dostali ste vianočnú odmenu?</div><h1>Rozdeľte ju na 4 časti</h1>"
+   },
+   {
+    "html": "<div class='num'>1</div><h2>Rezerva</h2><p>Ak ju ešte nemáte, toto je ideálny začiatok.</p>"
+   },
+   {
+    "html": "<div class='num'>2</div><h2>Najdrahší dlh</h2><p>Mimoriadna splátka ušetrí na úrokoch. Overte si podmienky v zmluve.</p>"
+   },
+   {
+    "html": "<div class='num'>3</div><h2>Cieľ na nový rok</h2><p>Dovolenka, auto, kurz. Peniaze odložené dopredu.</p>"
+   },
+   {
+    "html": "<div class='num'>4</div><h2>Malá radosť</h2><p>Áno, aj to. Bez výčitiek, ak sú prvé tri vybavené.</p>"
+   },
+   {
+    "cls": "cta",
+    "html": "<div class='kicker'>Koľko dať kam?</div><h2>Spočíta vám to šablóna</h2><div class='pill'>Odkaz v bio ↑</div>"
+   }
+  ],
+  "caption": "Vianočná odmena sa vie rozplynúť za týždeň. Skúste ju rozdeliť: 💶\n\n1️⃣ Rezerva\n2️⃣ Najdrahší dlh\n3️⃣ Cieľ na nový rok\n4️⃣ Malá radosť bez výčitiek\n\n💬 Na čo by ste ju použili vy?\n📥 Šablóna rozpočtu zadarmo v bio.\n\n#vianocnaodmena #rodinnefinancie #sporenie #rodinnyrozpocet #osobnefinancie #slovensko"
+ },
+ {
+  "id": "p17-predsavzatia",
+  "date": "2026-12-18T10:00:00",
+  "theme": "korálová",
+  "slides": [
+   {
+    "cls": "cover",
+    "html": "<div class='kicker'>Nový rok sa blíži</div><h1>Finančné predsavzatia, ktoré vydržia</h1><div class='sub'>4 pravidlá →</div>"
+   },
+   {
+    "html": "<div class='num'>1</div><h2>Len jedno naraz</h2><p>Jedno predsavzatie splnené je viac ako päť rozbehnutých.</p>"
+   },
+   {
+    "html": "<div class='num'>2</div><h2>Konkrétne číslo</h2><p>Nie „viac šetriť“, ale „100&nbsp;€ mesačne na rezervu“.</p>"
+   },
+   {
+    "html": "<div class='num'>3</div><h2>Automaticky</h2><p>Trvalý príkaz urobí prácu za vás. Vôľa nevydrží, automatika áno.</p>"
+   },
+   {
+    "html": "<div class='num'>4</div><h2>Kontrola raz mesačne</h2><p>10 minút na konci mesiaca. Ako sa darí?</p>"
+   },
+   {
+    "cls": "cta",
+    "html": "<div class='kicker'>Začnite 1. januára</div><h2>So šablónou rozpočtu zadarmo</h2><div class='pill'>Odkaz v bio ↑</div>"
+   }
+  ],
+  "caption": "Väčšina predsavzatí skončí vo februári. Tieto 4 pravidlá pomáhajú, aby vydržali: 🎯\n\n1️⃣ Len jedno naraz\n2️⃣ Konkrétne číslo\n3️⃣ Automaticky, trvalým príkazom\n4️⃣ Kontrola raz mesačne\n\n💬 Aké je vaše finančné predsavzatie na 2027?\n📥 Šablóna rozpočtu zadarmo v bio.\n\n#predsavzatia #novyrok #rodinnefinancie #sporenie #osobnefinancie #slovensko"
+ }
+]

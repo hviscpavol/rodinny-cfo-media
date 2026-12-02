@@ -1,0 +1,106 @@
+[
+ {
+  "id": "r14-predplatne",
+  "date": "2026-12-06T10:00:00",
+  "cover": 1.2,
+  "theme": "modrá",
+  "slides": [
+   {
+    "cls": "cover",
+    "html": "<h1>Predplatné za 9,99&nbsp;€ mesačne = 120&nbsp;€ ročne</h1>"
+   },
+   {
+    "html": "<div class='kicker'>Výpočet</div><h2>9,99&nbsp;€ × 12 mesiacov</h2><p>= takmer 120&nbsp;€ ročne. Za jedno jediné predplatné.</p>"
+   },
+   {
+    "html": "<h2>Koľko ich máte?</h2><ul><li>Streaming</li><li>Hudba</li><li>Cloud a aplikácie</li></ul>"
+   },
+   {
+    "html": "<h2>Tip</h2><p>Zrušte, čo ste za posledný mesiac neotvorili.</p>"
+   },
+   {
+    "cls": "cta",
+    "html": "<h2>Šablóna rozpočtu zadarmo</h2><div class='pill'>Odkaz v bio</div>"
+   }
+  ],
+  "caption": "Predplatné za 9,99 € mesačne = takmer 120 € ročne. 📺\n\nA väčšina z nás ich má viac. Streaming, hudba, cloud, aplikácie.\n\nTip: zrušte, čo ste za posledný mesiac neotvorili.\n\n💬 Koľko predplatných platíte vy?\n📥 Šablóna rozpočtu zadarmo v bio.\n\n#predplatne #setrenie #rodinnefinancie #osobnefinancie #rodinnyrozpocet #slovensko"
+ },
+ {
+  "id": "r15-obedy",
+  "date": "2026-12-10T10:00:00",
+  "cover": 1.2,
+  "theme": "horčicová",
+  "slides": [
+   {
+    "cls": "cover",
+    "html": "<h1>Obed v práci za 8&nbsp;€ = 1&nbsp;760&nbsp;€ ročne</h1>"
+   },
+   {
+    "html": "<div class='kicker'>Výpočet</div><h2>8&nbsp;€ × 220 pracovných dní</h2><p>= 1&nbsp;760&nbsp;€ ročne.</p>"
+   },
+   {
+    "html": "<h2>Nemusíte prestať</h2><p>Ale dva dni v týždni s obedom z domu ušetria cez 700&nbsp;€ ročne.</p>"
+   },
+   {
+    "html": "<h2>Tip</h2><p>Varte večer o porciu viac. Obed na zajtra je hotový.</p>"
+   },
+   {
+    "cls": "cta",
+    "html": "<h2>Šablóna rozpočtu zadarmo</h2><div class='pill'>Odkaz v bio</div>"
+   }
+  ],
+  "caption": "Obed v práci za 8 € každý pracovný deň = 1 760 € ročne. 🥗\n\nNemusíte prestať. Ale dva dni v týždni s obedom z domu ušetria cez 700 € ročne.\n\nTip: varte večer o porciu viac.\n\n💬 Nosíte si obedy z domu?\n📥 Šablóna rozpočtu zadarmo v bio.\n\n#obedy #setrenie #rodinnefinancie #osobnefinancie #rodinnyrozpocet #slovensko"
+ },
+ {
+  "id": "r16-2eura",
+  "date": "2026-12-14T10:00:00",
+  "cover": 1.2,
+  "theme": "korálová",
+  "slides": [
+   {
+    "cls": "cover",
+    "html": "<h1>Odložte 2&nbsp;€ denne = 730&nbsp;€ ročne</h1>"
+   },
+   {
+    "html": "<div class='kicker'>Výpočet</div><h2>2&nbsp;€ × 365 dní</h2><p>= 730&nbsp;€ za rok.</p>"
+   },
+   {
+    "html": "<h2>To je začiatok rezervy</h2><p>Alebo dovolenka. Alebo Vianoce bez dlhov.</p>"
+   },
+   {
+    "html": "<h2>Ako na to</h2><p>Trvalý príkaz 60&nbsp;€ mesačne na sporiaci účet. Hotovo.</p>"
+   },
+   {
+    "cls": "cta",
+    "html": "<h2>Šablóna rozpočtu zadarmo</h2><div class='pill'>Odkaz v bio</div>"
+   }
+  ],
+  "caption": "2 € denne = 730 € ročne. 🌱\n\nTo je začiatok rezervy, dovolenka alebo Vianoce bez dlhov.\n\nNajjednoduchšie: trvalý príkaz 60 € mesačne na sporiaci účet.\n\n💬 Na čo by ste odkladali vy?\n📥 Šablóna rozpočtu zadarmo v bio.\n\n#sporenie #rodinnefinancie #financnarezerva #osobnefinancie #rodinnyrozpocet #slovensko"
+ },
+ {
+  "id": "r17-zlava",
+  "date": "2026-12-16T10:00:00",
+  "cover": 1.2,
+  "theme": "slivková",
+  "slides": [
+   {
+    "cls": "cover",
+    "html": "<h1>Zľava 20&nbsp;% na vec, ktorú nepotrebujete = mínus 80&nbsp;€</h1>"
+   },
+   {
+    "html": "<div class='kicker'>Výpočet</div><h2>Vec za 100&nbsp;€ so zľavou 20&nbsp;%</h2><p>Neušetrili ste 20&nbsp;€. Minuli ste 80&nbsp;€.</p>"
+   },
+   {
+    "html": "<h2>Otázka pred nákupom</h2><p>Kúpil/a by som to aj za plnú cenu?</p>"
+   },
+   {
+    "html": "<h2>Ak nie</h2><p>Nepotrebujete to. Len sa vám páči zľava.</p>"
+   },
+   {
+    "cls": "cta",
+    "html": "<h2>Šablóna rozpočtu zadarmo</h2><div class='pill'>Odkaz v bio</div>"
+   }
+  ],
+  "caption": "Zľava 20 % na vec za 100 €, ktorú nepotrebujete? Neušetrili ste 20 €. Minuli ste 80 €. 🏷️\n\nPred nákupom sa spýtajte: kúpil/a by som to aj za plnú cenu?\n\n📤 Pošlite to niekomu pred vianočnými výpredajmi.\n📥 Šablóna rozpočtu zadarmo v bio.\n\n#zlavy #nakupy #setrenie #rodinnefinancie #rodinnyrozpocet #slovensko"
+ }
+]
